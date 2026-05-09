@@ -1,0 +1,27 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run main.py",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "env": {
+                "DATABASE_URL": "postgresql://postgres:admin1234@localhost:5432/try_confirm_cancel_pattern"
+            }
+        },
+        {
+            "name": "Debug current file",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "env": {
+                "DATABASE_URL": "postgresql://postgres:admin1234@localhost:5432/try_confirm_cancel_pattern"
+            }
+        }
+    ]
+}
